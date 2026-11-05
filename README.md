@@ -31,11 +31,11 @@
 
 ### Built With
 
--   [![React][React.js]][React-url]
--   [![TypeScript][TypeScript]][TypeScript-url]
--   [![Django][django]][django-url]
--   [![PostgreSQL][PostgreSQL]][PostgreSQL-url]
--   [![Celery][celery]][celery-url]
+- [![React][React.js]][React-url]
+- [![TypeScript][TypeScript]][TypeScript-url]
+- [![Django][django]][django-url]
+- [![PostgreSQL][PostgreSQL]][PostgreSQL-url]
+- [![Celery][celery]][celery-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
