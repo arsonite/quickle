@@ -4,7 +4,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/arsonite/quickquill">
-    <img src="files/quickquill-icon.png" alt="project icon" width="80" height="80">
+    <img src="files/quickquill-icon.svg" alt="QuickQuill icon" width="80" height="80">
   </a>
 
 <h1 align="center">quickquill</h3>
